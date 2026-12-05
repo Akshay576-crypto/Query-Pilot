@@ -1,8 +1,12 @@
+import os
 import requests
 
-OLLAMA_BASE_URL = "http://localhost:11434"
-MODEL = "qwen2.5:7b"
+OLLAMA_BASE_URL = os.getenv(
+    "OLLAMA_BASE_URL",
+    "http://localhost:11434"
+)
 
+MODEL = "qwen2.5:7b"
 
 def generate_response(prompt: str) -> str:
 

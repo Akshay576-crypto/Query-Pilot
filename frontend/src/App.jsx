@@ -2,7 +2,6 @@
 import { useMemo, useState } from "react";
 import {
   Activity,
-  ArrowUpRight,
   BarChart3,
   Bot,
   Database,
