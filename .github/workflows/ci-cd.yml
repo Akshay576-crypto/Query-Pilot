@@ -89,7 +89,7 @@ jobs:
         with:
           context: ./backend
           push: true
-          tags: ghcr.io/${{ github.repository_owner }}/querypilot-backend:latest
+          tags: ghcr.io/akshay576-crypto/querypilot-backend:latest
 
       - name: Build and push frontend
         uses: docker/build-push-action@v6
@@ -98,4 +98,4 @@ jobs:
           push: true
           build-args: |
             VITE_API_URL=http://localhost:8000
-          tags: ghcr.io/${{ github.repository_owner }}/querypilot-frontend:latest
+          tags: ghcr.io/akshay576-crypto/querypilot-frontend:latest
